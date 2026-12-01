@@ -55,7 +55,7 @@
     "npm-run-all2": "^9.0.0",
     "rimraf": "^5.0.10",
     "ts-jest": "^29.4.9",
-    "ts-patch": "^3.3.0",
+    "ts-patch": "^4.0.0",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.59.2",
     "webpack-bundle-analyzer": "4.10.2"
