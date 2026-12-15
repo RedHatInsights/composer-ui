@@ -11,7 +11,7 @@ const ComposerPage = () => {
       <>
         <Content component="p">{workspace.name}</Content>
         {workspace.children.length > 0 &&
-          workspace.children.map((ws) => <Workspace workspace={ws} />)}
+          workspace.children.map((ws) => <Workspace key={ws.id} workspace={ws} />)}
       </>
     );
   };
@@ -27,7 +27,7 @@ const ComposerPage = () => {
           <PageSection>
             <Content component="p">Hello, subscription composer!</Content>
             {data?.body.map((ws) => (
-              <Workspace workspace={ws} />
+              <Workspace key={ws.id} workspace={ws} />
             ))}
           </PageSection>
         </>
