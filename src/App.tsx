@@ -6,6 +6,8 @@ import Routing from './Routing';
 import './App.scss';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 
+const queryClient = new QueryClient();
+
 const App = () => {
   const { updateDocumentTitle } = useChrome();
 
@@ -13,8 +15,6 @@ const App = () => {
     // You can use directly the name of your app
     updateDocumentTitle('Subscription Composer');
   }, []);
-
-  const queryClient = new QueryClient();
 
   return (
     <QueryClientProvider client={queryClient}>
