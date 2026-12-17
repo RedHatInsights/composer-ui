@@ -4,6 +4,9 @@ import { useChrome } from '@redhat-cloud-services/frontend-components/useChrome'
 
 import Routing from './Routing';
 import './App.scss';
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+
+const queryClient = new QueryClient();
 
 const App = () => {
   const { updateDocumentTitle } = useChrome();
@@ -14,9 +17,11 @@ const App = () => {
   }, []);
 
   return (
-    <NotificationsProvider>
-      <Routing />
-    </NotificationsProvider>
+    <QueryClientProvider client={queryClient}>
+      <NotificationsProvider>
+        <Routing />
+      </NotificationsProvider>
+    </QueryClientProvider>
   );
 };
 
