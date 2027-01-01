@@ -59,7 +59,7 @@
     "ts-patch": "^4.0.0",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.59.2",
-    "webpack-bundle-analyzer": "4.10.2"
+    "webpack-bundle-analyzer": "5.4.3"
   },
   "insights": {
     "appname": "composer-ui"
