@@ -39,7 +39,7 @@
   "devDependencies": {
     "@cypress/code-coverage": "^4.0.0",
     "@cypress/react": "^10.0.0",
-    "@playwright/test": "1.66.0",
+    "@playwright/test": "1.66.1",
     "@redhat-cloud-services/eslint-config-redhat-cloud-services": "^3.1.1",
     "@redhat-cloud-services/frontend-components-config": "^6.14.5",
     "@redhat-cloud-services/playwright-test-auth": "^0.0.2",
